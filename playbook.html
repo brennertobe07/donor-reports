@@ -7,6 +7,7 @@
 </head>
 <body>
 <title>Donor Score Fundraising Playbook</title>
+<meta name="claude:search" content="A fundraising playbook built on voter donor-propensity scores: segments to ask, program ideas for mail, text and digital, ask strings, a month guide, and two working calculators that project cost, gifts and net for a mail or text campaign and write the query to pull the list. Dark dashboard style with tables and bar charts.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -145,23 +146,23 @@
 
 <div class="wrap">
   <header>
-    <span class="eyebrow">DPVA Finance · Donor Score · built 2026-10-20</span>
+    <span class="eyebrow">DPVA Finance · Donor Score · built 2026-12-08</span>
     <h1>Donor Score fundraising playbook</h1>
     <p class="lede">How to put the three scores to work in mail, digital, text and call time, who to ask, and how much. Counts come from Finance.dbo.VOTER_DONOR_SCORES joined to VAN and DPVA's own donor file. Response rates are assumptions to replace with test results.</p>
   </header>
 
   <div class="stats">
-    <div class="stat"><span class="v">416,169</span><span class="l">Top-10% voters with no matched gift anywhere: the new-donor pool</span></div>
-    <div class="stat"><span class="v">27,819</span><span class="l">DPVA's own donors (ActBlue + NGP) who score top 10%</span></div>
-    <div class="stat"><span class="v">372,403</span><span class="l">Mailable households among those new-donor prospects</span></div>
-    <div class="stat"><span class="v">166,244</span><span class="l">Textable cell numbers among the new-donor prospects (VAN-flagged cells)</span></div>
+    <div class="stat"><span class="v">414,505</span><span class="l">Top-10% voters with no matched gift anywhere: the new-donor pool</span></div>
+    <div class="stat"><span class="v">27,966</span><span class="l">DPVA's own donors (ActBlue + NGP) who score top 10%</span></div>
+    <div class="stat"><span class="v">344,984</span><span class="l">Mailable households among those new-donor prospects</span></div>
+    <div class="stat"><span class="v">165,531</span><span class="l">Textable cell numbers among the new-donor prospects (VAN-flagged cells)</span></div>
   </div>
 
   <section id="segments">
     <h2>Who to ask</h2>
-    <p class="intro">Why the top 10%: voters split into ten equal groups by score (10 is the highest), each bar the share of that score's donors in the group. All three scores put two-thirds or more of their donors in the top group: 65% for Donor, 68% for Federal, 75% for State/Local.</p>
+    <p class="intro">Why the top 10%: voters split into ten equal groups by score (10 is the highest), each bar the share of that score's donors in the group. All three scores put two-thirds or more of their donors in the top group: 65% for Donor, 67% for Federal, 75% for State/Local.</p>
     <div class="card" style="padding:0">
-      <div class="season deciles" id="deciles" role="img" aria-label="Share of donors by score decile. Top decile: Donor Score 64.8%, Federal 67.6%, State/Local 74.6%. Deciles 1 to 7 each hold under 4%."></div>
+      <div class="season deciles" id="deciles" role="img" aria-label="Share of donors by score decile. Top decile: Donor Score 64.8%, Federal 67.4%, State/Local 74.7%. Deciles 1 to 7 each hold 4% or less."></div>
     </div>
     <div class="legend"><span><i style="background:var(--accent)"></i>Donor Score</span><span><i style="background:var(--green)"></i>Fed Donor Score</span><span><i style="background:var(--amber)"></i>State/Local Donor Score</span></div>
     <p class="intro">Five segments, from the safest and warmest to the coldest. Top 5% means a Donor Score of 96–100; top 10% means 91–100.</p>
@@ -169,11 +170,11 @@
       <table>
         <thead><tr><th>Segment</th><th class="n">People</th><th>Best channels</th><th>Lead ask</th><th>List source</th></tr></thead>
         <tbody>
-          <tr><td>DPVA donors, top 10%, gave 2025–26</td><td class="n">4,377</td><td>Email, mail renewal, monthly upgrade</td><td>Highest gift ×1.5</td><td><span class="pill ok">DPVA file</span></td></tr>
-          <tr><td>DPVA donors, top 10%, last gave 2022–24</td><td class="n">4,973</td><td>Mail renewal, text, email</td><td>Highest gift</td><td><span class="pill ok">DPVA file</span></td></tr>
-          <tr><td>DPVA donors, top 10%, last gave before 2022</td><td class="n">18,469</td><td>Reactivation mail, text</td><td>Last gift, $35 floor</td><td><span class="pill ok">DPVA file</span></td></tr>
-          <tr><td>No matched gift, Donor Score 96–100</td><td class="n">166,316</td><td>Prospect mail (146,951 households), text, paid social</td><td>$35</td><td><span class="pill check">Score</span></td></tr>
-          <tr><td>No matched gift, Donor Score 91–95</td><td class="n">249,853</td><td>Text, paid social; mail only after the 96–100 test pays</td><td>$25</td><td><span class="pill check">Score</span></td></tr>
+          <tr><td>DPVA donors, top 10%, gave 2025–26</td><td class="n">4,633</td><td>Email, mail renewal, monthly upgrade</td><td>Highest gift ×1.5</td><td><span class="pill ok">DPVA file</span></td></tr>
+          <tr><td>DPVA donors, top 10%, last gave 2022–24</td><td class="n">4,934</td><td>Mail renewal, text, email</td><td>Highest gift</td><td><span class="pill ok">DPVA file</span></td></tr>
+          <tr><td>DPVA donors, top 10%, last gave before 2022</td><td class="n">18,399</td><td>Reactivation mail, text</td><td>Last gift, $35 floor</td><td><span class="pill ok">DPVA file</span></td></tr>
+          <tr><td>No matched gift, Donor Score 96–100</td><td class="n">165,327</td><td>Prospect mail (146,276 households), text, paid social</td><td>$35</td><td><span class="pill check">Score</span></td></tr>
+          <tr><td>No matched gift, Donor Score 91–95</td><td class="n">249,178</td><td>Text, paid social; mail only after the 96–100 test pays</td><td>$25</td><td><span class="pill check">Score</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -186,9 +187,9 @@
         <span class="tag">A · Direct mail</span>
         <h3>Renew DPVA donors, then test prospect mail by score</h3>
         <ul>
-          <li><b>Renewal and reactivation:</b> mail all 27,819 top-10% DPVA donors. The 18,469 who last gave before 2022 are the biggest win-back pool on the file.</li>
-          <li><b>Prospect test:</b> mail the 146,951 Donor Score 96–100 households with no matched gift. Hold back a random 10% as an unmailed control so the lift is measurable.</li>
-          <li><b>Roll out by band:</b> add 91–95 (225,452 households) only if the 96–100 cell beats breakeven. Leave voters scored 1–70 off prospect mail. They are 70% of voters but almost none give (0.7%).</li>
+          <li><b>Renewal and reactivation:</b> mail all 27,966 top-10% DPVA donors. The 18,399 who last gave before 2022 are the biggest win-back pool on the file.</li>
+          <li><b>Prospect test:</b> mail the 146,276 Donor Score 96–100 households with no matched gift. Hold back a random 10% as an unmailed control so the lift is measurable.</li>
+          <li><b>Roll out by band:</b> add 91–95 (225,094 households) only if the 96–100 cell beats breakeven. Leave voters scored 1–70 off prospect mail. They are 70% of voters but almost none give (0.7%).</li>
           <li><b>Package:</b> one household piece addressed to the highest-scoring voter at the address, with a reply device carrying the ask string.</li>
         </ul>
       </div>
@@ -196,20 +197,20 @@
         <span class="tag">B · Digital and text</span>
         <h3>Phones and ad audiences, since cold prospects have almost no emails</h3>
         <ul>
-          <li><b>The gap:</b> only 25 of the 166,316 top-5% prospects have an email that is not already on DPVA's email list. Email fundraising works for DPVA's own ActBlue donors, but it cannot reach new prospects without an email append.</li>
-          <li><b>Subscribers who never gave:</b> 25,615 top-5% prospects (51,726 in the top 10%) are on DPVA's email list but have no matched gift. They already get DPVA's email asks, so they are not counted as email prospects. The email program can sort them by score for a first-gift ask.</li>
-          <li><b>Peer-to-peer text:</b> 68,960 top-5% prospects have a number VAN flags as a cell (most VAN "cell phones" are flagged likely landlines). Send a short ask with an ActBlue link, tested in waves of 10–20K by score band.</li>
+          <li><b>The gap:</b> only 17 of the 165,327 top-5% prospects have an email that is not already on DPVA's email list. Email fundraising works for DPVA's own ActBlue donors, but it cannot reach new prospects without an email append.</li>
+          <li><b>Subscribers who never gave:</b> 25,695 top-5% prospects (51,514 in the top 10%) are on DPVA's email list but have no matched gift. They already get DPVA's email asks, so they are not counted as email prospects. The email program can sort them by score for a first-gift ask.</li>
+          <li><b>Peer-to-peer text:</b> 68,865 top-5% prospects have a number VAN flags as a cell (most VAN "cell phones" are flagged likely landlines). Send a short ask with an ActBlue link, tested in waves of 10–20K by score band.</li>
           <li><b>Paid social matched audiences:</b> upload name, address and cell for the top 5% to Meta and Google. Seed lookalikes from DPVA's own donors only.</li>
-          <li><b>Monthly upgrade:</b> 434 of the 4,377 active top-10% DPVA donors already give monthly. Ask the rest to switch to $10, $15 or $25 a month.</li>
-          <li><b>Email append:</b> a vendor can add emails for the 140,618 top-5% prospects with no usable email. Price it against the text and ads results first.</li>
+          <li><b>Monthly upgrade:</b> 420 of the 4,633 active top-10% DPVA donors already give monthly. Ask the rest to switch to $10, $15 or $25 a month.</li>
+          <li><b>Email append:</b> a vendor can add emails for the 139,552 top-5% prospects with no usable email. Price it against the text and ads results first.</li>
         </ul>
       </div>
       <div class="card">
         <span class="tag">C · Call time, events, phones</span>
         <h3>Other ways the score helps</h3>
         <ul>
-          <li><b>Call time:</b> 3,007 top-10% DPVA donors have given $250 or more in one gift. Rank candidate and chair call sheets by score, then by highest gift.</li>
-          <li><b>House parties and events:</b> pick hosts and invite lists by locality. Fairfax, Arlington, Loudoun, Chesterfield and Henrico hold the most top-10% prospects.</li>
+          <li><b>Call time:</b> 3,033 top-10% DPVA donors have given $250 or more in one gift. Rank candidate and chair call sheets by score, then by highest gift.</li>
+          <li><b>House parties and events:</b> pick hosts and invite lists by locality. Fairfax, Arlington, Loudoun, Chesterfield and Prince William hold the most top-10% prospects.</li>
           <li><b>Telefundraising:</b> 94% of top-5% prospects have a phone in VAN, so a paid phone program can reach the households mail does not convert.</li>
           <li><b>Suppression:</b> drop voters scored 1–70 from every cold prospect list to save postage and ad spend.</li>
           <li><b>2027 General Assembly:</b> the State/Local Donor Score finds likely state givers for HD and Senate candidates' own prospecting.</li>
@@ -293,9 +294,9 @@
         <div class="blk">
           <h3>Prospects <span class="muted h3sub">no matched gift</span></h3>
           <div class="presets" role="group" aria-label="Prospect segment" id="pros-pick">
-            <button type="button" data-hh="146951" data-overlap="5232" data-curve="A">Score 96–100</button>
-            <button type="button" data-hh="225452" data-overlap="3248" data-curve="B">Score 91–95</button>
-            <button type="button" data-hh="372403" data-overlap="8480" data-curve="AB">Score 91–100</button>
+            <button type="button" data-hh="146276" data-overlap="5249" data-curve="A">Score 96–100</button>
+            <button type="button" data-hh="225094" data-overlap="3293" data-curve="B">Score 91–95</button>
+            <button type="button" data-hh="344984" data-overlap="8277" data-curve="AB">Score 91–100</button>
           </div>
           <label class="check"><input type="checkbox" id="skip-overlap" checked> <span>Skip households where a DPVA donor lives (<span class="num" id="overlap-n">—</span>)</span></label>
           <div class="field">
@@ -424,9 +425,9 @@
         <div class="blk">
           <h3>Prospects <span class="muted h3sub">no matched gift</span></h3>
           <div class="presets" role="group" aria-label="Text prospect segment" id="t-pros-pick">
-            <button type="button" data-n="68960" data-overlap="274" data-curve="A">Score 96–100</button>
-            <button type="button" data-n="97284" data-overlap="186" data-curve="B">Score 91–95</button>
-            <button type="button" data-n="166244" data-overlap="460" data-curve="AB">Score 91–100</button>
+            <button type="button" data-n="68865" data-overlap="276" data-curve="A">Score 96–100</button>
+            <button type="button" data-n="96666" data-overlap="180" data-curve="B">Score 91–95</button>
+            <button type="button" data-n="165531" data-overlap="456" data-curve="AB">Score 91–100</button>
           </div>
           <label class="check"><input type="checkbox" id="t-skip" checked> <span>Skip numbers that belong to a DPVA donor (<span class="num" id="t-overlap-n">—</span>)</span></label>
           <div class="field">
@@ -524,8 +525,8 @@
   </section>
 
   <div class="foot">
-    <p>Counts: VA voters in VAN scored 2026-10-20. "No matched gift" means no row in Finance.dbo.VA_DONORS: no matched gift from any source in any year. DPVA's own donors are matched ActBlue (AB) and NGP contributors, 38,396 in all, any year. Households are distinct mailing address plus ZIP. Gift medians for prospects come from top-5% voters who already give (all matched sources), used only as a reference point for amounts, not to select anyone.</p>
-    <p>Email counts (2026-10-27) come from Finance.dbo.VA_PROSPECTS, which adds NGP Digital emails and holds voters on the current voter file, so its top-5% total differs slightly from the count above. Every active Digital email belongs to a current DPVA email subscriber.</p>
+    <p>Counts: VA voters in VAN scored 2026-12-08. "No matched gift" means no row in Finance.dbo.VA_DONORS: no matched gift from any source in any year. DPVA's own donors are matched ActBlue (AB) and NGP contributors, 38,507 in all, any year. Households are distinct mailing address plus ZIP. Gift medians for prospects come from top-5% voters who already give (all matched sources), used only as a reference point for amounts, not to select anyone.</p>
+    <p>Email counts (2026-12-08) come from Finance.dbo.VA_PROSPECTS, which adds NGP Digital emails and holds voters on the current voter file, so its top-5% total differs slightly from the count above. Every active Digital email belongs to a current DPVA email subscriber.</p>
     <p>Not included: donors who never matched to a voter, and out-of-state donors.</p>
   </div>
 </div>
@@ -538,10 +539,10 @@
   const int = new Intl.NumberFormat('en-US');
   const val = (id) => Math.max(0, +$(id).value || 0);
   // Prospects with no matched gift, 25 equal bins per band, highest model probability first:
-  // average DonorProb per bin (VOTER_DONOR_SCORES, 2026-10-20). A = score 96-100, B = 91-95.
+  // average DonorProb per bin (VOTER_DONOR_SCORES, 2026-12-08; sql/playbook_queries.sql ##calculator). A = score 96-100, B = 91-95.
   const CURVE = {
-    A: [.732366,.611697,.556030,.518228,.489399,.465481,.444886,.426938,.411093,.396545,.383334,.370943,.359540,.348752,.338835,.329557,.320763,.312633,.304936,.297477,.290440,.283778,.277421,.271307,.265353].map((p) => [6653, p]),
-    B: [.258351,.250375,.242725,.235508,.228583,.222066,.215815,.209902,.204208,.198803,.193666,.188694,.183934,.179368,.174943,.170748,.166661,.162679,.158867,.155189,.151641,.148187,.144869,.141672,.138574].map((p) => [9994, p]),
+    A: [.739683,.618744,.563178,.525543,.495696,.471062,.450212,.431611,.415064,.400061,.386523,.373993,.362603,.351962,.342088,.332908,.324222,.316103,.308389,.300885,.293811,.287041,.280593,.274459,.268586].map((p) => [6614, p]),
+    B: [.261492,.253449,.245834,.238545,.231707,.225137,.218872,.212836,.207229,.201818,.196657,.191630,.186910,.182330,.177884,.173647,.169524,.165532,.161734,.158050,.154488,.151053,.147740,.144511,.141383].map((p) => [9968, p]),
   };
   CURVE.AB = CURVE.A.concat(CURVE.B);
   // How much likelier the top share of a list is to give than the whole list.
@@ -570,11 +571,11 @@
   const maxS = Math.max(...SEASON);
   $('season').innerHTML = SEASON.map((x, i) =>
     '<div class="mcol"><div class="mtrack"><span class="mv">' + x.toFixed(2) + '</span><div class="mbar ' + monthScen(x) + '" style="height:' + (x / maxS * 85).toFixed(1) + '%"></div></div><span class="ml">' + MONTHS[i] + '</span></div>').join('');
-  // Share of each score's donors in each score decile, 1-10 (reports\donor-scores\breakdown-data\deciles.csv, 2026-10-20 build).
+  // Share of each score's donors in each score decile, 1-10 (reports\donor-scores\breakdown-data\deciles.csv, 2026-12-08 build).
   const DECILES = {
-    accent: [0.1, 0.3, 0.6, 0.9, 1.5, 2.4, 3.9, 7.6, 17.8, 64.8],
-    green:  [0.1, 0.3, 0.4, 0.7, 1.1, 1.9, 3.4, 6.9, 17.7, 67.6],
-    amber:  [0.1, 0.2, 0.4, 0.6, 1.0, 1.7, 3.0, 5.6, 12.8, 74.6],
+    accent: [0.1, 0.3, 0.5, 0.9, 1.5, 2.4, 4.0, 7.6, 17.8, 64.8],
+    green:  [0.1, 0.2, 0.4, 0.7, 1.1, 1.9, 3.4, 7.0, 17.7, 67.4],
+    amber:  [0.1, 0.2, 0.3, 0.6, 1.0, 1.8, 2.9, 5.5, 12.9, 74.7],
   };
   const maxD = Math.max(...Object.values(DECILES).flat());
   $('deciles').innerHTML = DECILES.accent.map((_, i) =>
@@ -584,7 +585,7 @@
   // Top-10% DPVA donor households by which groups live there (bit 1 = gave 2025-26, 2 = last gave
   // 2022-24, 4 = lapsed before 2022, 8 = someone gave under a DPVA direct-mail source code in NGP),
   // from VOTER_DONOR_SCORES + AB/NGP gifts + NGP_WORK (sql/playbook_queries.sql ##mail).
-  const MASKS = { 1: 3558, 2: 4086, 3: 64, 4: 16850, 5: 178, 6: 204, 7: 2, 9: 461, 10: 491, 11: 19, 12: 582, 13: 51, 14: 42, 15: 1 };
+  const MASKS = { 1: 3786, 2: 4057, 3: 70, 4: 16780, 5: 184, 6: 201, 7: 2, 9: 471, 10: 484, 11: 18, 12: 579, 13: 54, 14: 41, 15: 1 };
   const GROUPS = [8, 1, 2, 4];   // the order a shared household is claimed in
   function split(sel) {
     const hhBy = { 8: 0, 1: 0, 2: 0, 4: 0 };
@@ -656,7 +657,7 @@
 -- Columns: ${idCol}, Cell, DonorScore, TestGroup.
 -- Prospects: score ${band}, top ${phh} households by DonorProb${skip ? ', skipping households where a DPVA donor lives' : ''}.
 -- DPVA donors (top 10%): ${gtxt}.
--- Expected rows: ${phh + d.hh} (${phh} prospect + ${d.hh} donor households), against the 2026-10-20 score build.
+-- Expected rows: ${phh + d.hh} (${phh} prospect + ${d.hh} donor households), against the 2026-12-08 score build.
 -- Output: one row per household, the highest-scoring voter there. TestGroup marks a fixed 10% Control.
 -- VAN data (Voter File Swap Agreement): keep on DPVA systems.
 SET NOCOUNT ON;
@@ -808,14 +809,14 @@ ORDER BY x.Cell, x.DonorScore DESC;
 
   // ── Text calculator ─────────────────────────────────────────────
   // Prospect numbers (a VAN-flagged cell, one per number, not a DPVA donor's number), 25 equal bins
-  // per band, average DonorProb, highest first (sql/playbook_queries.sql ##text, 2026-10-24).
+  // per band, average DonorProb, highest first (sql/playbook_queries.sql ##text, 2026-12-08).
   const TCURVE = {
-    A: [.748094,.627147,.568794,.528762,.499184,.474409,.452999,.433936,.417322,.402065,.388273,.375491,.363719,.352396,.341802,.332204,.323041,.314575,.306556,.298913,.291608,.284603,.277967,.271635,.265482].map((p) => [2748, p]),
-    B: [.258391,.250487,.242958,.235869,.229073,.222548,.216396,.210619,.205023,.199610,.194399,.189488,.184680,.180023,.175509,.171278,.167173,.163156,.159265,.155508,.151907,.148448,.145059,.141733,.138577].map((p) => [3884, p]),
+    A: [.755432,.633638,.574880,.535974,.504568,.479214,.457427,.438733,.421443,.405411,.391275,.378237,.366417,.355425,.345027,.335476,.326491,.318186,.310190,.302435,.295094,.288141,.281385,.274986,.268782].map((p) => [2744, p]),
+    B: [.261532,.253619,.246019,.238808,.232014,.225649,.219402,.213330,.207888,.202559,.197474,.192429,.187706,.183138,.178747,.174440,.170235,.166122,.162248,.158460,.154837,.151286,.147895,.144629,.141409].map((p) => [3860, p]),
   };
   TCURVE.AB = TCURVE.A.concat(TCURVE.B);
   // Top-10% DPVA donor numbers by group bits, the same bits as MASKS (##text).
-  const TMASKS = { 1: 1698, 2: 2023, 3: 3, 4: 8472, 5: 8, 6: 9, 9: 216, 10: 233, 11: 2, 12: 241, 13: 3, 14: 5 };
+  const TMASKS = { 1: 1799, 2: 2013, 3: 3, 4: 8446, 5: 8, 6: 9, 9: 222, 10: 234, 11: 2, 12: 239, 13: 2, 14: 6 };
   // Text assumptions, judgment, not measured. Prospects: [click-through %, give rate of clicks %, gift $].
   // Donors: [gave % of numbers texted, gift $]. Text gifts run smaller than mail gifts.
   const TSCEN = {
@@ -881,7 +882,7 @@ ORDER BY x.Cell, x.DonorScore DESC;
 -- Columns: ${tIdCol}, FirstName, LastName, Phone, Segment, DonorScore, TestGroup.
 -- Prospects: score ${band}, top ${n} numbers by DonorProb${skip ? ', skipping numbers that belong to a DPVA donor' : ''}.
 -- DPVA donors (top 10%): ${gtxt}.
--- Expected rows: ${n + d.hh} (${n} prospect + ${d.hh} donor numbers), against the 2026-10-20 score build.
+-- Expected rows: ${n + d.hh} (${n} prospect + ${d.hh} donor numbers), against the 2026-12-08 score build.
 -- Phone: the first of CellPhone, PreferredPhone, HomePhone that VAN flags Verified or Likely Cell.
 -- One row per number. TestGroup marks the same fixed 10% Control as the mail export.
 -- VAN data (Voter File Swap Agreement): keep on DPVA systems.
